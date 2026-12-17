@@ -6,6 +6,11 @@
 *.swp
 .buildlog/
 .history
+.idea/
+*.iml
+
+# Applications should commit their resolved dependency versions.
+!pubspec.lock
 
 # Flutter repo-specific
 /bin/cache/
